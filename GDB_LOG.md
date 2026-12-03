@@ -41,13 +41,12 @@ Breakpoint, `display low`, `display mid`, `display high`, and the values after t
 2: mid
 3. high
 
--Line 113: low = 0, high = -15328 (gabage value before init)
+-Line 113: low = 0, high = -15328 (garbage value before assignment)
+-Line 114 low = 0, high = 0 (after  assignment high = count - 1)
 
--Line 114 low = 0, high = 0 (after high = count - 1)
+-Line 116: low = 0, high = 0 (entering the while loop)
 
--Line 116: low = 0, high = 0 (entering while loop)
-
--Line 117: low = 0, mid = 32767 (before mid initialization), high = 0
+-Line 117: low = 0, mid = 32767 (before the mid initialization to high), high = 0
 
 
 The conditional stop you set (`condition N low > high`) and what it caught:
