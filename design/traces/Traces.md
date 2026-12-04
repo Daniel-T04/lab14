@@ -3,7 +3,7 @@
 
  ## Selection Sort Trace:
 
-* **Initial array: [15, 2, 96, 45, 12, 60]*
+* *Initial array: [15, 2, 96, 45, 12, 60]*
 
 * **Pass 1:**
 
@@ -28,7 +28,7 @@ Comparisons made in this pass: 4
 
 Number of comparisons made so far: 9 
 
-* **Array after Pass 2: [2, 12, 96, 45, 15, 60]*
+* *Array after Pass 2: [2, 12, 96, 45, 15, 60]*
 
 
 
@@ -41,7 +41,7 @@ Comparisons made in this pass: 3
 
 Number of comparisons made so far: 12
 
-* **Array after Pass 3: [2, 12, 15, 45, 96, 60]*
+* *Array after Pass 3: [2, 12, 15, 45, 96, 60]*
 
 
 
