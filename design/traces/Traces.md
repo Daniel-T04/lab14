@@ -3,90 +3,69 @@
 
  ## Selection Sort Trace:
 
-
-Initial array: [15, 2, 96, 45, 12, 60]
+* **Initial array: [15, 2, 96, 45, 12, 60]*
 
 * **Pass 1:**
 
 
 Look to all the array elements 1 through 5 and find the minimum element which is 2 at index 1
 
-
 Comparisons made in this pass: 5 
-
 
 Number of comparisons made so far: 5
 
-
-Array after Pass 1: [2, 15, 96, 45, 12, 60]
-
+* **Array after Pass 1: [2, 15, 96, 45, 12, 60]*
 
 
 
 
-Pass 2:
 
+* **Pass 2:**
 
 Look array elements from 2 through 5 and find the minimum element which is 12 at index 4.
 
-
 Comparisons made in this pass: 4 
-
 
 Number of comparisons made so far: 9 
 
-
-Array after Pass 2: [2, 12, 96, 45, 15, 60]
-
+* **Array after Pass 2: [2, 12, 96, 45, 15, 60]*
 
 
 
-Pass 3:
 
+* **Pass 3:**
 
 Look the array element from 3 through 5 and find the minimum element which is 15 at index 4.
 
-
 Comparisons made in this pass: 3
-
 
 Number of comparisons made so far: 12
 
-
-Array after Pass 3: [2, 12, 15, 45, 96, 60]
-
+* **Array after Pass 3: [2, 12, 15, 45, 96, 60]*
 
 
 
-Pass 4: 
 
+* **Pass 4:**  
 
 Scans the array elements from 4 through 5 and find the minimum element which is 45 at index 3.
 
-
 Comparisons made in this pass: 2
 
-
 Number of comparisons made so far: 14
-
 
 Array after Pass 4: [2, 12, 15, 45, 96, 60]
 
 
 
 
-Pass 5: 
-
-
+* **Pass 5:** 
 
 Look at array element index 5 to find the minimum is 60 at index 5 
 
-
 Comparisons made this pass: 1
 
-
 Total comparisons made so far: 15
-
 
 Array after Pass 5: [2, 12, 15, 60, 96]
 
@@ -94,136 +73,84 @@ Array after Pass 5: [2, 12, 15, 60, 96]
 
 
 
-Insertion Sort Trace: 
+## Insertion Sort Trace: 
 
 
-Initial Array [15, 2, 96, 45, 12, 60]
+* **Initial Array [15, 2, 96, 45, 12, 60]*
 
-
-Pass 1: 
-
-
+* **Pass 1:** 
+*
 Compare 2 with 15, because 2 < 12 true, shifts 15 right in index 1.
-
 
 Moves 2 at index 0
 
-
 Comparisons made this pass: 1 
-
 
 Number of comparison made so far: 1
 
-
-Array after Pass 1: [2, 15, 96, 45, 12, 60]
-
+* **Array after Pass 1: [2, 15, 96, 45, 12, 60]*
 
 
-
-
-
-Pass 2:
-
+* **Pass 2:**
 
 Compare 96 with 15, since 96 < 15 is false then compares 64 with 45, no shift needed on the values
 
-
-
 Comparisons made this pass: 1 
-
-
 
 Number of comparisons made so far: 2
 
-
-
-Array after Pass 2: [2, 15, 96, 45, 12, 60]
-
+* **Array after Pass 2: [2, 15, 96, 45, 12, 60]*
 
 
 
 
-
-
-
-Pass 3:
-
+* **Pass 3:**
 
 Compare 45 with 96, 96 < 45 so true, move 96 to index 3 and 45 compared with 15 is false so no change in order.
 
-
 Moves 45 at index 2.
-
 
 Comparisons made this pass: 2
 
-
 Total comparisons made so far: 4
 
-
-Array after Pass 3: [2, 15, 45, 96, 60]
-
+* **Array after Pass 3: [2, 15, 45, 96, 60]*
 
 
 
 
-
-
-Pass 4: 
+* **Pass 4:** 
 
 
 Compares 96, 45 and 15 right, Stops when comparing against 2.
 
-
-
 moves 12 to index 1. 
-
-
 
 Comparisons made this pass: 4 
 
-
-
 Number of comparisons made so far: 8
 
-
-
-Array after Pass 4: [2, 12, 15, 45, 96, 60]
-
+* **Array after Pass 4: [2, 12, 15, 45, 96, 60]*
 
 
 
 
-
-Pass 5: 
-
+* **Pass 5:** 
 
 Compares 45 and 96 then moves 96 at index 5.
 
-
-
 Moves 60 to index 4.
-
-
 
 Comparisons made this pass: 2
 
-
-
 Total comparisons made so far: 10
 
-
-
-Array after Pass 5: [2, 12, 15, 45, 60, 96]
-
+* **Array after Pass 5: [2, 12, 15, 45, 60, 96]*
 
 
 
 
-
-
-
-Binary Search Trace:
+## Binary Search Trace:
 
 
 The target present in the array elements:
