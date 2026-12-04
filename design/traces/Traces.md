@@ -1,14 +1,12 @@
-Task 1 Traces
+## Task 1 Traces
 
 
-Selection Sort Trace:
+ ## Selection Sort Trace:
 
 
 Initial array: [15, 2, 96, 45, 12, 60]
 
-
-
-Pass 1:
+* **Pass 1:**
 
 
 Look to all the array elements 1 through 5 and find the minimum element which is 2 at index 1
